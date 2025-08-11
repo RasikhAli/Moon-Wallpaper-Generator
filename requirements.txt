@@ -1,0 +1,16 @@
+Flask
+Pillow
+requests
+beautifulsoup4
+skyfield
+matplotlib
+geopy
+timezonefinder
+pytz
+lxml
+numpy
+Werkzeug
+Jinja2
+MarkupSafe
+click
+itsdangerous
